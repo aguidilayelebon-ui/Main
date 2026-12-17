@@ -1,0 +1,4 @@
+﻿station,date,annee,mois,mois_nom,valeur,climatologie,sigma_mois,anomalie,z_anomalie
+Maroua,2000-03-01,2000,3,MARS,27.989,31.056,1.119,-3.067,-2.74
+Garoua,1997-04-01,1997,4,AVRIL,31.217,33.303,0.8,-2.086,-2.607
+Garoua,1999-10-01,1999,10,OCTOBRE,26.338,28.173,0.731,-1.835,-2.511

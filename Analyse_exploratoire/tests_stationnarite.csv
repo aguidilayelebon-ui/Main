@@ -1,0 +1,5 @@
+﻿station,serie,ADF p (H0: racine unitaire),KPSS p (H0: stationnaire)
+Maroua,brute,0.0129,0.1
+Maroua,anomalies,0.0,0.01
+Garoua,brute,0.0082,0.0825
+Garoua,anomalies,0.0,0.01
